@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.10] - 2026-12-11
+### Details
+#### Fixed
+- Update vulnerable dependencies by @alex-karpenko in [#80](https://github.com/alex-karpenko/psql-query-exporter/pull/80)
+
 ## [0.3.9] - 2026-11-27
 ### Details
 #### Fixed
@@ -287,6 +292,7 @@ All notable changes to this project will be documented in this file.
 
 * @oleksii-karpenko-rri made their first contribution
 
+[0.3.10]: https://github.com/alex-karpenko/psql-query-exporter/compare/v0.3.9..v0.3.10
 [0.3.9]: https://github.com/alex-karpenko/psql-query-exporter/compare/v0.3.8..v0.3.9
 [0.3.8]: https://github.com/alex-karpenko/psql-query-exporter/compare/v0.3.7..v0.3.8
 [0.3.7]: https://github.com/alex-karpenko/psql-query-exporter/compare/v0.3.6..v0.3.7
